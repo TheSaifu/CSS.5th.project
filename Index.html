@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>specificity</title>
+    <style>
+
+    </style>
+</head>
+
+<body> 
+ Write html and css code to style a paragrap inside a div which contains 5 other paragraphs. The first paragrap must
+    have background color yellow and text color red. The other paragraphs must have background color blue and text color
+    white. The html is written below for your reference. Do not change the HTMl -->
+<div style="color: red; background-color: yellowgreen;">
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolorum maiores laborum ut laudantium temporibus
+            sapiente iure quae sint animi! Modi dolorem velit nisi.</p>
+        <p>I am One</p>
+        <p>I am Two</p>
+        <p>I am Three</p>
+        <p>I am Four</p>
+        <p>I am Five</p>
+    </div>
+    <div style="color: white; background-color: blue;">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Adipisci quasi, fugiat aperiam reiciendis, delectus
+            voluptatem aut aspernatur possimus aliquam sequi, accusantium nulla quae.</p>
+        <p style="color: white; background-color: blue;">I am aslo One </p>
+        <p>I am aslo Two </p>
+        <p>I am aslo Three </p>
+        <p>I am aslo Four </p>
+        <p>I am aslo Five </p>
+    </div>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cascade</title>
+    <style>
+        h1 {
+            color: aqua;
+        }
+
+        .yellow {
+            color: yellow;
+        }
+
+        .cred {
+            color: red;
+        }
+
+        .cpurple {
+            color: purple;
+        }
+        /* The specificity of this selector is 1 + 10 + 10 + 10 + 10 */
+        a.saifclass.saif-class[href]:hover{
+            color:blueviolet;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        <h1 class="yellow cred cpurple">CSS Specificity</h1>
+    </div>
+</body>
+
+</html> 
